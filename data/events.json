@@ -1,10 +1,150 @@
 {
- "generated_at": "2026-11-30T06:16:07+00:00",
+ "generated_at": "2026-12-07T06:15:42+00:00",
  "week": {
-  "start": "2026-11-30",
-  "end": "2026-12-06"
+  "start": "2026-12-07",
+  "end": "2026-12-13"
  },
  "events": [
+  {
+   "id": "cine-changer-l-eau-des-fleurs",
+   "category": "cinema",
+   "title": "Changer l'eau des fleurs",
+   "description": "Film de Jean-Pierre Jeunet (Drame). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html",
+   "tags": [
+    "Cinéma",
+    "Drame"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-everybody-digs-bill-evans",
+   "category": "cinema",
+   "title": "Everybody Digs Bill Evans",
+   "description": "Film de Grant Gee (Biopic musical). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014226.html",
+   "tags": [
+    "Cinéma",
+    "Biopic musical"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-le-chat-chapeaute",
+   "category": "cinema",
+   "title": "Le Chat chapeauté",
+   "description": "Film de Alessandro Carloni et Erica Rivinoja (Animation). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html",
+   "tags": [
+    "Cinéma",
+    "Animation"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-mariage-au-gout-d-orange",
+   "category": "cinema",
+   "title": "Mariage au goût d'orange",
+   "description": "Film de Christophe Honoré (Comédie dramatique). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033622.html",
+   "tags": [
+    "Cinéma",
+    "Comédie dramatique"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-nina-roza",
+   "category": "cinema",
+   "title": "Nina Roza",
+   "description": "Film de Geneviève Dulude-De Celles (Drame). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.html",
+   "tags": [
+    "Cinéma",
+    "Drame"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-tanger-blues",
+   "category": "cinema",
+   "title": "Tanger blues",
+   "description": "Film de Ali Mesbahi (Comédie dramatique). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.html",
+   "tags": [
+    "Cinéma",
+    "Comédie dramatique"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-wildwood",
+   "category": "cinema",
+   "title": "Wildwood, la prophétie de la forêt",
+   "description": "Film de Travis Knight (Animation). Sortie en salles en France le 09/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=296439.html",
+   "tags": [
+    "Cinéma",
+    "Animation"
+   ],
+   "source": "web"
+  },
   {
    "id": "cine-27-ans-et-demi",
    "category": "cinema",
@@ -14,7 +154,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -34,7 +174,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -42,6 +182,26 @@
    "tags": [
     "Cinéma",
     "Animation"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-behemoth",
+   "category": "cinema",
+   "title": "Behemoth !",
+   "description": "Film de Tony Gilroy (Drame). Sortie en salles en France le 02/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021740.html",
+   "tags": [
+    "Cinéma",
+    "Drame"
    ],
    "source": "web"
   },
@@ -54,7 +214,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -74,7 +234,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -94,7 +254,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -102,6 +262,26 @@
    "tags": [
     "Cinéma",
     "Drame"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-le-lievre",
+   "category": "cinema",
+   "title": "Le Lièvre",
+   "description": "Film de Gonzague Legout (Thriller). Sortie en salles en France le 02/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014166.html",
+   "tags": [
+    "Cinéma",
+    "Thriller"
    ],
    "source": "web"
   },
@@ -114,7 +294,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -122,6 +302,46 @@
    "tags": [
     "Cinéma",
     "Drame — reprise"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-mon-fils-president",
+   "category": "cinema",
+   "title": "Mon fils président",
+   "description": "Film de Mathias Mlekuz (Comédie). Sortie en salles en France le 02/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044336.html",
+   "tags": [
+    "Cinéma",
+    "Comédie"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "cine-operation-tramway",
+   "category": "cinema",
+   "title": "Opération tramway",
+   "description": "Film de Mehdi Benallal (Documentaire). Sortie en salles en France le 02/12/2026.",
+   "venue": "Cinémas parisiens",
+   "address": "",
+   "arrondissement": "",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-13",
+   "schedule": "Séances en salles, horaires sur allocine.fr / offi.fr",
+   "price": "Selon cinéma",
+   "free": false,
+   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024935.html",
+   "tags": [
+    "Cinéma",
+    "Documentaire"
    ],
    "source": "web"
   },
@@ -134,7 +354,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -154,7 +374,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-25",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -174,7 +394,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-25",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -194,7 +414,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-25",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -214,7 +434,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-25",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -234,7 +454,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-25",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -254,7 +474,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-25",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -274,7 +494,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-18",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -294,7 +514,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-18",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -314,7 +534,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-18",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -334,7 +554,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-18",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -354,7 +574,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-18",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -374,7 +594,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-11",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -394,7 +614,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-11",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -414,7 +634,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-11",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -434,7 +654,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-11",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -454,7 +674,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-11",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -474,7 +694,7 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-11-11",
-   "end_date": "2026-12-06",
+   "end_date": "2026-12-13",
    "schedule": "Séances en salles, horaires sur offi.fr",
    "price": "Selon cinéma",
    "free": false,
@@ -482,146 +702,6 @@
    "tags": [
     "Cinéma",
     "Fantastique"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-godzilla-minus-zero",
-   "category": "cinema",
-   "title": "Godzilla Minus Zero",
-   "description": "Film de Takashi Yamazaki (Science-fiction). Sortie en salles en France le 04/11/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-11-04",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/godzilla-minus-zero-108323.html",
-   "tags": [
-    "Cinéma",
-    "Science-fiction"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-l-affaire-marie-claire",
-   "category": "cinema",
-   "title": "L'Affaire Marie-Claire",
-   "description": "Film de Lauriane Escaffre, Yvo Muller (Drame judiciaire). Sortie en salles en France le 04/11/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-11-04",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/laffaire-marie-claire-108326.html",
-   "tags": [
-    "Cinéma",
-    "Drame judiciaire"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-un-bon-patron",
-   "category": "cinema",
-   "title": "Un bon patron",
-   "description": "Film de Philippe de Chauveron (Comédie). Sortie en salles en France le 04/11/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-11-04",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/un-bon-patron-108329.html",
-   "tags": [
-    "Cinéma",
-    "Comédie"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-wild-horse-nine",
-   "category": "cinema",
-   "title": "Wild Horse Nine",
-   "description": "Film de Martin McDonagh (Thriller). Sortie en salles en France le 04/11/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-11-04",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/wild-horse-nine-108322.html",
-   "tags": [
-    "Cinéma",
-    "Thriller"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-hope",
-   "category": "cinema",
-   "title": "Hope",
-   "description": "Film de Hong-jin Na (Thriller). Sortie en salles en France le 28/10/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-10-28",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/hope-108215.html",
-   "tags": [
-    "Cinéma",
-    "Thriller"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-le-fantôme-de-l-opéra",
-   "category": "cinema",
-   "title": "Le Fantôme de l'Opéra",
-   "description": "Film de Alexandre Castagnetti (Fantastique). Sortie en salles en France le 28/10/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-10-28",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/le-fantome-de-lopera-108222.html",
-   "tags": [
-    "Cinéma",
-    "Fantastique"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "cine-moulin",
-   "category": "cinema",
-   "title": "Moulin",
-   "description": "Film de László Nemes (Drame historique). Sortie en salles en France le 28/10/2026.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-10-28",
-   "end_date": "2026-12-06",
-   "schedule": "Séances en salles, horaires sur offi.fr",
-   "price": "Selon cinéma",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html",
-   "tags": [
-    "Cinéma",
-    "Drame historique"
    ],
    "source": "web"
   },
@@ -1404,47 +1484,6 @@
    "source": "opendata.paris.fr"
   },
   {
-   "id": "en-detention-124375",
-   "category": "conference",
-   "title": "En détention",
-   "description": "Cycle de conférences dans le cadre de l'exposition Prisonnières, les dernières années de la prison Saint-Lazare (1919-1932)",
-   "venue": "Archives de Paris",
-   "address": "18 boulevard Sérurier 75019 Paris",
-   "arrondissement": "75019",
-   "start_date": "2026-10-24",
-   "end_date": "2026-12-02",
-   "schedule": "Le mercredi 02 décembre 2026 · de 17h00 à 19h00 · Le mercredi 25 novembre 2026 · de 19h00 à 21h00 ·",
-   "price": "Gratuit",
-   "free": true,
-   "url": "https://www.paris.fr/evenements/en-detention-124375",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/18/huge-d04241f482faa43af0a56d958695e4a5.jpg",
-   "tags": [
-    "Histoire"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "conferences-art-sciences-sur-les-chemins-du-vivant-histoires",
-   "category": "conference",
-   "title": "Conférences Art-Sciences : Sur les chemins du vivant – Histoires naturelles du XXIe siècle",
-   "description": "\"Sur les chemins du vivant – Histoires naturelles du XXIe siècle\" est un cycle de 3 conférences Art-sciences imaginé et animé par Marlène Bourderon, peintre, plasticienne et jardinière passionnée par les sciences de la vie et de la Terre. Chaque conférence est indépendante et…",
-   "venue": "Le Plant B, La Ressourcerie des jardiniers",
-   "address": "5 boulevard Poniatowski 75012 Paris",
-   "arrondissement": "75012",
-   "start_date": "2026-10-03",
-   "end_date": "2026-12-05",
-   "schedule": "Le samedi 05 décembre 2026 · de 17h00 à 19h00 ·",
-   "price": "1 place adulte : 10€ 1 place enfant : 5€",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/conferences-art-sciences-sur-les-chemins-du-vivant-histoires-naturelles-du-xxie-siecle-124753",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/24/huge-b0fe4c0f02b7e6e336c522f45459d13f.jpg",
-   "tags": [
-    "Nature",
-    "Sciences"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
    "id": "a-la-recherche-d-agatha-christie-dans-les-bibliotheques-du-s",
    "category": "conference",
    "title": "A la recherche d'Agatha Christie dans les bibliothèques du sud-ouest parisien",
@@ -2057,6 +2096,28 @@
    "source": "opendata.paris.fr"
   },
   {
+   "id": "le-cirque-arlette-gruss-presente-essentiel-125617",
+   "category": "spectacle",
+   "title": "Le cirque Arlette Gruss présente Essentiel !",
+   "description": "Le cirque Arlette Gruss est de retour à Paris avec sa nouvelle création 2026/2027 : Essentiel !",
+   "venue": "Chapiteau Arlette Gruss",
+   "address": "Pelouse de Reuilly 75012 Paris",
+   "arrondissement": "75012",
+   "start_date": "2026-12-04",
+   "end_date": "2026-12-13",
+   "schedule": "Du vendredi 04 décembre 2026 au dimanche 13 décembre 2026 : ·",
+   "price": "Réservations sur notre site ou contacter notre billetterie au 0812 106 406 de 12h à 19h ou à…",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-cirque-arlette-gruss-presente-essentiel-125617",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/07/huge-08580ce6ef9cb3e2d59fbad5a0fe647c.jpg",
+   "tags": [
+    "Cirque",
+    "Enfants",
+    "Spectacle musical"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
    "id": "la-velu-e-cabaret-de-tous-poils-123572",
    "category": "spectacle",
    "title": "La Velu.e - cabaret de tous poils",
@@ -2073,6 +2134,26 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/06/02/huge-e1db2f1a9f421f92e5ff4e303a808102.jpg",
    "tags": [
     "Spectacle musical"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "gravity-other-myths-126915",
+   "category": "spectacle",
+   "title": "Gravity & Other Myths",
+   "description": "La compagnie australienne Gravity & Other Myths revient à La Villette avec un spectacle ébouriffant de virtuosité.",
+   "venue": "La Villette",
+   "address": "211, avenue Jean Jaurès 75019 Paris",
+   "arrondissement": "75019",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-26",
+   "schedule": "Du mercredi 02 décembre 2026 au samedi 26 décembre 2026 : · mardi, mercredi, jeudi, vendredi · de 19h00 à 20h00 · samedi · de 18h00 à 19h00 · dimanche · de 16h00 à 17h00 ·",
+   "price": "De 10 à 28 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/gravity-other-myths-126915",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-a797119fbb139cf06f811ac7e29f6df3.jpg",
+   "tags": [
+    "Cirque"
    ],
    "source": "opendata.paris.fr"
   },
@@ -2140,6 +2221,26 @@
    "source": "opendata.paris.fr"
   },
   {
+   "id": "casse-noisette-116374",
+   "category": "spectacle",
+   "title": "Casse-noisette",
+   "description": "Le ballet magique « Casse-noisette » fait son entrée traditionnelle sur scène en hiver.",
+   "venue": "Théâtre Le 13e Art",
+   "address": "30, avenue d'Italie 75013 Paris",
+   "arrondissement": "75013",
+   "start_date": "2026-12-03",
+   "end_date": "2027-01-02",
+   "schedule": "Du jeudi 03 décembre 2026 au samedi 02 janvier 2027 : · mercredi, jeudi, vendredi, samedi · de 15h00 à 17h00 ·",
+   "price": "De 45 à 75 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/casse-noisette-116374",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-03d9e0dd8908d139f43dbccf969135b5.png",
+   "tags": [
+    "Danse"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
    "id": "la-belle-et-la-bete-127545",
    "category": "spectacle",
    "title": "La Belle et la Bête",
@@ -2178,6 +2279,27 @@
    "tags": [
     "Enfants",
     "Spectacle musical"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "le-cirque-phenix-presente-odyssee-par-les-etoiles-du-cirque-",
+   "category": "spectacle",
+   "title": "Le Cirque Phénix présente Odyssée par les étoiles du Cirque de Pékin",
+   "description": "Depuis des millénaires, les arts de l’acrobatie repoussent les limites du possible. Aujourd’hui, 40 Étoiles du Cirque de Pékin leur donnent une dimension nouvelle. Entre prouesses vertigineuses, grâce et tableaux spectaculaires, ODYSSÉE vous entraîne dans un voyage…",
+   "venue": "Pelouse de Reuilly",
+   "address": "Bois de Vincennes - Place du Cardinal Lavigerie 75012 Paris",
+   "arrondissement": "75012",
+   "start_date": "2026-11-28",
+   "end_date": "2027-01-10",
+   "schedule": "Du samedi 28 novembre 2026 au dimanche 10 janvier 2027 : ·",
+   "price": "Payant",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-cirque-phenix-presente-odyssee-par-les-etoiles-du-cirque-de-pekin-126979",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/03/huge-69893e622bff5f3829071675eed08bbe.jpg",
+   "tags": [
+    "Cirque",
+    "Enfants"
    ],
    "source": "opendata.paris.fr"
   },
@@ -2242,6 +2364,27 @@
    "source": "opendata.paris.fr"
   },
   {
+   "id": "volte-le-nouveau-spectacle-du-cirque-bouglione-126938",
+   "category": "spectacle",
+   "title": "Volte, le nouveau spectacle du cirque Bouglione",
+   "description": "Volte fait rimer prouesses et promesses, émotions et sensations sur la piste du Cirque d'Hiver-Bouglione, le plus beau cirque du monde ! Des numéros haut de gamme souvent couronnés de prix et récompensés dans les plus grands festivals internationaux : équestre ou d'acrobatie,…",
+   "venue": "Cirque d'Hiver Bouglione",
+   "address": "110, rue Amelot 75011 Paris",
+   "arrondissement": "75011",
+   "start_date": "2026-11-07",
+   "end_date": "2027-03-07",
+   "schedule": "Du samedi 07 novembre 2026 au dimanche 07 mars 2027 : ·",
+   "price": "Payant",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/volte-le-nouveau-spectacle-du-cirque-bouglione-126938",
+   "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-8ae1eceab94c0a195259ac0fdb51b0a9.jpg",
+   "tags": [
+    "Cirque",
+    "Enfants"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
    "id": "les-folies-gruss-dans-son-nouvel-ecrin-125698",
    "category": "spectacle",
    "title": "LES FOLIES GRUSS DANS SON NOUVEL ECRIN",
@@ -2262,6 +2405,28 @@
    "source": "opendata.paris.fr"
   },
   {
+   "id": "les-folies-gruss-dans-son-nouvel-ecrin-126296",
+   "category": "spectacle",
+   "title": "Les folies Gruss dans son nouvel écrin",
+   "description": "Les Folies Gruss sont de retour à Paris pour une nouvelle saison sous le signe de l'art équestre, de la musique et la transmissions. Venez découvrir Les Folies Gruss dans son nouvel écrin parisien jusqu'au 28 mars 2027 avec une comédie musicale, équestre et saltimbanque et une…",
+   "venue": "Les Folies Gruss",
+   "address": "Carrefour des Cascades 75016 Paris",
+   "arrondissement": "75016",
+   "start_date": "2026-10-03",
+   "end_date": "2027-03-28",
+   "schedule": "Du samedi 03 octobre 2026 au dimanche 28 mars 2027 : ·",
+   "price": "Billetterie mardi au dimanche Tél: 01 45 01 71 26 PMR obligatoire par Tél. Tarif (spec. hors restauration Prestige :…",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/les-folies-gruss-dans-son-nouvel-ecrin-126296",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/20/huge-d2208483a8756e8bd823b47d23f5e663.jpg",
+   "tags": [
+    "Spectacle musical",
+    "Cirque",
+    "Enfants"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
    "id": "aladin-127547",
    "category": "spectacle",
    "title": "Aladin",
@@ -2278,6 +2443,27 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-76c563ce3e9fa825d94af6346acf6b42.jpg",
    "tags": [
     "Enfants",
+    "Spectacle musical"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "orphee-124804",
+   "category": "spectacle",
+   "title": "Orphée",
+   "description": "Dans cette nouvelle production d’Orphée et Eurydice, le chœur du Le Concert Spirituel rejoint Les Siècles sous la direction de Speranza Scappucci pour redonner toute sa force dramatique et poétique à l’un des grands mythes fondateurs de l’opéra. Dans la mise en scène épurée de…",
+   "venue": "Théâtre des Champs Elysées",
+   "address": "15 avenue Montaigne 75008 Paris",
+   "arrondissement": "75008",
+   "start_date": "2026-04-18",
+   "end_date": "2027-04-29",
+   "schedule": "Le jeudi 29 avril 2027 · de 15h00 à 16h30 · Le mardi 27 avril 2027 · de 19h00 à 20h30 · Le dimanche 25 avril 2027 · de 20h00 à 21h30 · Le vendredi 23 avril 2027 · de 19h30 à 21h00 · Le mardi 20…",
+   "price": "Payant",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/orphee-124804",
+   "image": "https://cdn.paris.fr/qfapv4/2026/09/25/huge-8a6cfe64eb500fa213580967c09abcb9.jpeg",
+   "tags": [
+    "Concert",
     "Spectacle musical"
    ],
    "source": "opendata.paris.fr"
