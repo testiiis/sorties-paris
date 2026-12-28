@@ -1,10 +1,125 @@
 {
- "generated_at": "2026-12-21T06:16:19+00:00",
+ "generated_at": "2026-12-28T06:05:37+00:00",
  "week": {
-  "start": "2026-12-21",
-  "end": "2026-12-27"
+  "start": "2026-12-28",
+  "end": "2027-01-03"
  },
  "events": [
+  {
+   "id": "avis-de-tempete",
+   "category": "cinema",
+   "title": "Avis de tempête",
+   "description": "Comédie de Ludovic Bernard : Christian Clavier en André Malraux face à la disparition de la Joconde, avec Elsa Zylberstein.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/336345-storm-warning-christian-clavier-as-malraux-faces-the-disappearance-of-the-mona-lisa",
+   "tags": [
+    "Comédie"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "l-homme-qui-s-envola",
+   "category": "cinema",
+   "title": "L'Homme qui s'envola",
+   "description": "Thriller d'Olivier Ducray avec Charlotte Gainsbourg et Yvan Attal, adapté d'un roman d'Antoine Bello.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/357622-the-man-who-flew-away-charlotte-gainsbourg-and-yvan-attal-star-in-a-thriller-in-theaters",
+   "tags": [
+    "Thriller"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "les-coeurs-affames",
+   "category": "cinema",
+   "title": "Les Cœurs affamés",
+   "description": "Film de Nanni Moretti avec Louis Garrel et Jasmine Trinca. Romance.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/360661-hungry-hearts-the-trailer-for-nanni-moretti-s-film",
+   "tags": [
+    "Romance",
+    "Film d'auteur"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "les-filles-d-abraham",
+   "category": "cinema",
+   "title": "Les Filles d'Abraham",
+   "description": "Premier film de Hanaël El Yousfi avec Mélissa Guers, Ava Baya et Gabrielle Cohen.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/355372-the-daughters-of-abraham-hanael-el-yousfi-s-debut-film-hits-cinemas",
+   "tags": [
+    "Premier film"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "un-monde-entre-nous",
+   "category": "cinema",
+   "title": "Un Monde entre nous",
+   "description": "Film d'animation de Kohei Kadowaki : deux amis d'enfance grandissent ensemble sur vingt-cinq ans.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/354679-a-world-between-us-a-twenty-five-year-friendship-in-kohei-kadowaki-s-film",
+   "tags": [
+    "Animation"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "you-can-see-everything",
+   "category": "cinema",
+   "title": "You Can See Everything",
+   "description": "Documentaire de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/355957-you-can-see-everything-the-trailer-for-the-documentary-about-elizabeth-holmes",
+   "tags": [
+    "Documentaire"
+   ],
+   "source": "web"
+  },
   {
    "id": "angry-birds-3",
    "category": "cinema",
@@ -14,8 +129,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-23",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/348349-angry-birds-the-great-takeoff-a-new-trailer-featuring-jisoo",
@@ -26,24 +141,6 @@
    "source": "web"
   },
   {
-   "id": "cine-spectacle-la-lanterne-des-tout-petits-117800",
-   "category": "cinema",
-   "title": "Ciné-spectacle : La lanterne des tout-petits",
-   "description": "Connaissez-vous la lanterne magique ? Considérée comme l’ancêtre du cinéma, cette machine fut la première à pouvoir projeter des images lumineuses, agrandies sur un écran. Une fois glissés dans la lanterne, des simples dessins peints sur plaque de verre devenaient le support…",
-   "venue": "Fondation Jérôme Seydoux-Pathé",
-   "address": "73 avenue des Gobelins 75013 Paris",
-   "arrondissement": "75013",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-23",
-   "schedule": "Le mercredi 23 décembre 2026 · de 16h30 à 17h00 ·",
-   "price": "Tarif unique : 8 € Forfait Famille (4 places, maximum 2 adultes) : 28 € Forfait Famille Plus (5 places, maximum 2…",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/cine-spectacle-la-lanterne-des-tout-petits-117800",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/20/huge-276acbd779c7ca042fbf0e119d5d204b.jpg",
-   "tags": [],
-   "source": "opendata.paris.fr"
-  },
-  {
    "id": "i-play-rocky",
    "category": "cinema",
    "title": "I Play Rocky",
@@ -52,13 +149,33 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-23",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/350884-rocky-the-story-of-sylvester-stallone-hits-cinemas-in-december-2026",
    "tags": [
     "Documentaire"
+   ],
+   "source": "web"
+  },
+  {
+   "id": "jumanji-bienvenue-dans-notre-monde",
+   "category": "cinema",
+   "title": "Jumanji : Bienvenue dans notre monde",
+   "description": "Aventure comique avec Dwayne Johnson, Jack Black, Kevin Hart et Karen Gillan.",
+   "venue": "Cinémas parisiens",
+   "address": "Paris",
+   "arrondissement": "",
+   "start_date": "2026-12-23",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
+   "price": "Selon les salles",
+   "free": false,
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/348357-jumanji-welcome-to-our-world-never-gets-old",
+   "tags": [
+    "Aventure",
+    "Comédie"
    ],
    "source": "web"
   },
@@ -71,33 +188,13 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-23",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/354692-the-trial-a-man-must-prove-his-identity-to-his-village-in-kai-stanicke-s-film",
    "tags": [
     "Drame"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "mysterious-skin",
-   "category": "cinema",
-   "title": "Mysterious Skin (restauration 4K)",
-   "description": "De Gregg Araki. Drame : deux anciens coéquipiers cherchent à comprendre leur enfance.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/359452-mysterious-skin-gregg-araki-s-drama-returns-to-theaters-in-4k",
-   "tags": [
-    "Drame",
-    "Reprise"
    ],
    "source": "web"
   },
@@ -128,8 +225,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-23",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/356286-the-baltimorons-christmas-in-baltimore-jay-duplass-s-comedy-trailer",
@@ -137,45 +234,6 @@
     "Comédie"
    ],
    "source": "web"
-  },
-  {
-   "id": "film-la-petite-fanfare-de-noel-et-atelier-bruitage-au-studio",
-   "category": "cinema",
-   "title": "Film « La Petite Fanfare de Noël » et atelier bruitage au Studio des Ursulines",
-   "description": "Participez à un atelier bruitage d'un extrait de film, en lien avec les projection de plusieurs courts métrages sur la thématique de Noël et de la musique !",
-   "venue": "Studio des Ursulines",
-   "address": "10 Rue des Ursulines 75005 Paris",
-   "arrondissement": "75005",
-   "start_date": "2026-12-22",
-   "end_date": "2026-12-22",
-   "schedule": "Le mardi 22 décembre 2026 · de 10h15 à 11h30 ·",
-   "price": "Tarifs habituels du cinéma.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/film-la-petite-fanfare-de-noel-et-atelier-bruitage-au-studio-des-ursulines-128284",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/16/huge-672056447062759e1756b8594e0fc833.png",
-   "tags": [
-    "Atelier",
-    "Enfants"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "seance-jeune-public-les-feeries-retrouvees-de-melies-117803",
-   "category": "cinema",
-   "title": "Séance jeune public : Les féeries retrouvées de Méliès",
-   "description": "À travers trois films issus de ses collections, la Fondation propose une plongée dans l’univers féerique de Georges Méliès, l’un des premiers magiciens du cinéma.",
-   "venue": "Fondation Jérôme Seydoux-Pathé",
-   "address": "73 avenue des Gobelins 75013 Paris",
-   "arrondissement": "75013",
-   "start_date": "2026-12-22",
-   "end_date": "2026-12-22",
-   "schedule": "Le mardi 22 décembre 2026 · de 14h30 à 15h30 ·",
-   "price": "De 4 à 7 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/seance-jeune-public-les-feeries-retrouvees-de-melies-117803",
-   "image": "https://cdn.paris.fr/qfapv4/2026/08/20/huge-01098c73938cbfd9ef05b76115b29fc5.jpg",
-   "tags": [],
-   "source": "opendata.paris.fr"
   },
   {
    "id": "avengers-doomsday",
@@ -186,8 +244,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/avengers-doomsday-108811.html",
@@ -205,33 +263,14 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/carmen-loiseau-rebelle-108259.html",
    "tags": [
     "Animation",
     "Famille"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "classe-libre",
-   "category": "cinema",
-   "title": "Classe libre",
-   "description": "D'Ambroise Sabbagh. Documentaire sur une classe des Cours Florent avant son dernier spectacle.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/classe-libre-108814.html",
-   "tags": [
-    "Documentaire"
    ],
    "source": "web"
   },
@@ -244,51 +283,13 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/dune-troisieme-partie-108813.html",
    "tags": [
     "Science-fiction"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "je-vois-des-immeubles",
-   "category": "cinema",
-   "title": "Je vois des immeubles tomber comme la foudre",
-   "description": "De Clio Barnard. Drame : deux amis d'enfance de Birmingham (Anthony Boyle, Joe Cole).",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/je-vois-des-immeubles-tomber-comme-la-foudre-108783.html",
-   "tags": [
-    "Drame"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "la-bola-negra",
-   "category": "cinema",
-   "title": "La Bola negra",
-   "description": "De Javier Ambrossi et Javier Calvo. Drame traversant trois époques de l'histoire espagnole, avec Penélope Cruz.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/la-bola-negra-108781.html",
-   "tags": [
-    "Drame"
    ],
    "source": "web"
   },
@@ -301,32 +302,13 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/la-ou-lherbe-est-plus-verte-108819.html",
    "tags": [
     "Documentaire"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "le-facteur-humain",
-   "category": "cinema",
-   "title": "Le Facteur humain",
-   "description": "De Nicolas Saada. Science-fiction.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/le-facteur-humain-108817.html",
-   "tags": [
-    "Science-fiction"
    ],
    "source": "web"
   },
@@ -339,8 +321,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/le-pere-noel-est-une-ordure-20423.html",
@@ -359,33 +341,14 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/leo-le-chant-des-oceans-108544.html",
    "tags": [
     "Animation",
     "Enfants"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "route-algerienne",
-   "category": "cinema",
-   "title": "Route algérienne",
-   "description": "De Rabah Ameur-Zaïmeche. Drame : deux routiers traversent le Sahara algérien.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.offi.fr/cinema/evenement/route-algericaine-108815.html",
-   "tags": [
-    "Drame"
    ],
    "source": "web"
   },
@@ -398,30 +361,11 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-16",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.offi.fr/cinema/evenement/six-mois-dans-la-maison-rose-et-bleue-107996.html",
-   "tags": [
-    "Drame"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "barca-zou",
-   "category": "cinema",
-   "title": "Barça Zou",
-   "description": "De Paul Nouhet. Quatre amis revivent un été de skate à Barcelone.",
-   "venue": "Cinémas parisiens",
-   "address": "",
-   "arrondissement": "",
-   "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
-   "price": "Selon les cinémas",
-   "free": false,
-   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/354676-barca-goes-on-vacation-with-skaters-a-tale-told-ten-years-later",
    "tags": [
     "Drame"
    ],
@@ -436,8 +380,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/328490-changing-the-water-for-the-flowers-hits-theaters",
@@ -455,8 +399,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/359312-everybody-digs-bill-evans-grant-gee-s-film-opens-in-theaters-today",
@@ -475,8 +419,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/357196-la-faille-the-thriller-starring-piccoli-and-tognazzi-returns-to-cinemas",
@@ -495,8 +439,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/330786-the-cat-in-the-hat-hits-the-big-screen",
@@ -515,8 +459,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/359167-christophe-honore-s-orange-flavored-wedding-hits-cinemas-today",
@@ -534,8 +478,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/353719-tanger-blues-hits-theaters",
@@ -553,8 +497,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-09",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/351136-wildwood-the-forest-prophecy-hits-theaters",
@@ -573,8 +517,8 @@
    "address": "",
    "arrondissement": "",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-27",
-   "schedule": "Séances en salles, horaires selon les cinémas",
+   "end_date": "2027-01-03",
+   "schedule": "Séances selon les salles",
    "price": "Selon les cinémas",
    "free": false,
    "url": "https://geekslands.fr/box-office-france-asterix-en-tete-billie-et-hunger-games-resistent/",
@@ -585,41 +529,42 @@
    "source": "web"
   },
   {
-   "id": "rudolph-valentino-l-enigmatique-127776",
+   "id": "ma-petite-cinematheque-24931",
    "category": "cinema",
-   "title": "Rudolph Valentino, l'énigmatique",
-   "description": "À l’occasion du centenaire de sa mort, la Fondation rend hommage à Rudolph Valentino à travers un cycle d’une dizaine de films muets de genres très variés, illustrant la vaste palette de jeu de l’acteur.",
-   "venue": "Fondation Jérôme Seydoux-Pathé",
-   "address": "73 avenue des Gobelins 75013 Paris",
-   "arrondissement": "75013",
+   "title": "Ma petite cinémathèque",
+   "description": "Toute l'année dans les salles de la Cinémathèque Française, des séances de cinéma sont présentées aux enfants pour découvrir les grands classiques du cinéma, du monde entier et de toutes les époques.",
+   "venue": "La Cinémathèque française - Musée du Cinéma",
+   "address": "51, rue de Bercy 75012 Paris",
+   "arrondissement": "75012",
    "start_date": "2026-12-02",
-   "end_date": "2026-12-22",
-   "schedule": "Du mercredi 02 décembre 2026 au mardi 22 décembre 2026 : ·",
-   "price": "Accès aux espaces d'exposition uniquement De 3 à 5 euros. Billet couplé 1 séance de cinéma + accès aux espaces…",
+   "end_date": "2027-02-28",
+   "schedule": "Du mercredi 02 décembre 2026 au dimanche 28 février 2027 : · mercredi, dimanche · de 15h00 à 17h00 ·",
+   "price": "Payant",
    "free": false,
-   "url": "https://www.paris.fr/evenements/rudolph-valentino-l-enigmatique-127776",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/18/huge-1088467f261f14560e85eb4669eda0a1.jpg",
-   "tags": [],
+   "url": "https://www.paris.fr/evenements/ma-petite-cinematheque-24931",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/01/huge-a83a91d9b3784c167dcced8475a9b0bd.jpg",
+   "tags": [
+    "Enfants"
+   ],
    "source": "opendata.paris.fr"
   },
   {
-   "id": "kennedy-yanko-ce-qui-nous-rassemble-127436",
+   "id": "kennedy-yanko-ce-qui-nous-rassemble-124908",
    "category": "exposition",
    "title": "Kennedy Yanko. Ce qui nous rassemble",
-   "description": "Dans le cadre du programme dédié au dialogue entre l’architecture et l'art contemporain, la Cité de l’architecture et du patrimoine invite Kennedy Yanko, artiste américaine de premier plan, à investir ses espaces. Elle y présente un ensemble inédit de sculptures conçu en…",
-   "venue": "Palais de Tokyo",
-   "address": "13 Avenue du Président Wilson 75116 Paris",
-   "arrondissement": "75116",
+   "description": "Artiste américaine de renom, Kennedy Yanko présente un ensemble inédit d’œuvres en regard des moulages de la Cité.",
+   "venue": "Cité de l'architecture et du patrimoine",
+   "address": "1, place du Trocadéro et du 11 Novembre 75016 Paris",
+   "arrondissement": "75016",
    "start_date": "2026-10-16",
    "end_date": "2027-01-03",
-   "schedule": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : · jeudi · de 12h00 à 00h00 · lundi, mercredi, vendredi, samedi, dimanche · de 12h00 à 22h00 ·",
-   "price": "De 10 à 13 euros.",
+   "schedule": "Du vendredi 16 octobre 2026 au dimanche 03 janvier 2027 : · jeudi · de 11h00 à 21h00 · lundi, mercredi, vendredi, samedi, dimanche · de 11h00 à 19h00 ·",
+   "price": "De 0 à 13 euros.",
    "free": false,
-   "url": "https://www.paris.fr/evenements/kennedy-yanko-ce-qui-nous-rassemble-127436",
+   "url": "https://www.paris.fr/evenements/kennedy-yanco-124908",
    "image": "https://cdn.paris.fr/qfapv4/2026/11/12/huge-db36fafb47c3d649e83d3f85d1e8c23c.jpg",
    "tags": [
-    "Art contemporain",
-    "Peinture"
+    "Art contemporain"
    ],
    "source": "opendata.paris.fr"
   },
@@ -661,6 +606,24 @@
    "tags": [
     "Art contemporain"
    ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "exposition-animalia-bestiaire-de-la-collection-al-thani-1144",
+   "category": "exposition",
+   "title": "Exposition \"Animalia. Bestiaire de la Collection Al Thani\"",
+   "description": "La Collection Al Thani à l’Hôtel de la Marine propose une exposition qui examine comment, à différentes époques et dans diverses régions du monde, les cultures ont été fascinées par le royaume animal et s’en sont inspirées.",
+   "venue": "Hôtel de la Marine",
+   "address": "2 place de la Concorde 75008 Paris",
+   "arrondissement": "75008",
+   "start_date": "2026-07-01",
+   "end_date": "2027-01-10",
+   "schedule": "Du mercredi 01 juillet 2026 au dimanche 10 janvier 2027 : ·",
+   "price": "Plein tarif : 13 € Gratuités habituelles applicables",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/exposition-animalia-bestiaire-de-la-collection-al-thani-114430",
+   "image": "https://cdn.paris.fr/qfapv4/2026/06/18/huge-b2066c75b6dfd0d8d5fb51d70572d5f0.jpg",
+   "tags": [],
    "source": "opendata.paris.fr"
   },
   {
@@ -1117,6 +1080,26 @@
    "source": "opendata.paris.fr"
   },
   {
+   "id": "georges-perec-modes-d-emploi-116769",
+   "category": "exposition",
+   "title": "Georges Perec, modes d'emploi",
+   "description": "La BnF consacre à l’écrivain Georges Perec (1936-1982), figure majeure de la littérature française du XXe siècle et membre emblématique de l’Oulipo, une grande exposition de près de 300 pièces. Auteur notamment des Choses, de La Disparition et de La Vie mode d’emploi, traduit…",
+   "venue": "Bibliothèque François-Mitterrand – Galerie 2",
+   "address": "Quai François Mauriac 75013 Paris",
+   "arrondissement": "75013",
+   "start_date": "2026-10-13",
+   "end_date": "2027-02-14",
+   "schedule": "Du mardi 13 octobre 2026 au dimanche 14 février 2027 : · dimanche · de 13h00 à 19h00 · mardi, mercredi, jeudi, vendredi, samedi · de 10h00 à 19h00 ·",
+   "price": "De 0 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/georges-perec-modes-d-emploi-116769",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-bd1e68a439606940552d6119a0087a2e.jpg",
+   "tags": [
+    "Littérature"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
    "id": "le-cirque-fabrique-de-l-art-moderne-127379",
    "category": "exposition",
    "title": "Le cirque, fabrique de l'art moderne",
@@ -1155,6 +1138,24 @@
     "Art contemporain",
     "Street-art"
    ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "toi-et-ta-bande-exposition-collective-117953",
+   "category": "exposition",
+   "title": "Toi et ta bande. Exposition collective",
+   "description": "L’exposition « Toi et ta bande » rassemble des pratiques d’artistes et de collectifs situé·es sur des territoires variés – campagne, haute montagne, insularité – et dont le point commun est de choisir d’être à l’écart des centres urbains.",
+   "venue": "Palais de Tokyo",
+   "address": "13 Avenue du Président Wilson 75116 Paris",
+   "arrondissement": "75116",
+   "start_date": "2026-10-21",
+   "end_date": "2027-02-14",
+   "schedule": "Du mercredi 21 octobre 2026 au dimanche 14 février 2027 : · jeudi · de 12h00 à 00h00 · lundi, mercredi, vendredi, samedi, dimanche · de 12h00 à 22h00 ·",
+   "price": "De 9 à 13 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/toi-et-ta-bande-exposition-collective-117953",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-8f8cd68d52e43b69ba4d244e21358854.jpg",
+   "tags": [],
    "source": "opendata.paris.fr"
   },
   {
@@ -1214,6 +1215,27 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/07/21/huge-c596dd37a83e44fb75c80b52f02559f1.jpg",
    "tags": [
     "Art contemporain"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "ibrahim-mahama-le-temps-des-recoltes-117950",
+   "category": "exposition",
+   "title": "Ibrahim Mahama. Le Temps des récoltes",
+   "description": "À l’automne 2026, la Fondation Cartier pour l’art contemporain présente Le Temps des récoltes, une exposition d’une ampleur inédite en France de l’artiste ghanéen Ibrahim Mahama, accompagné de neuf artistes associés : Dorothy Akpene Amenuke, Gideon Appah, James Barnor, Cercle…",
+   "venue": "Fondation Cartier pour l'art contemporain",
+   "address": "2, place du Palais Royal 75001 Paris",
+   "arrondissement": "75001",
+   "start_date": "2026-10-22",
+   "end_date": "2027-02-28",
+   "schedule": "Du jeudi 22 octobre 2026 au dimanche 28 février 2027 : · mardi · de 11h00 à 22h00 · mercredi, jeudi, vendredi, samedi, dimanche · de 11h00 à 20h00 ·",
+   "price": "De 10 à 15 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/ibrahim-mahama-le-temps-des-recoltes-117950",
+   "image": "https://cdn.paris.fr/qfapv4/2026/08/24/huge-293c8985e0451057e2f4910a5492cbf1.jpg",
+   "tags": [
+    "Art contemporain",
+    "Nature"
    ],
    "source": "opendata.paris.fr"
   },
@@ -1327,7 +1349,7 @@
    "arrondissement": "75008",
    "start_date": "2026-12-16",
    "end_date": "2027-03-20",
-   "schedule": "Du mercredi 16 décembre 2026 au dimanche 21 mars 2027 : · vendredi · de 10h00 à 22h00 · mardi, mercredi, jeudi, samedi · de 10h00 à 19h30 · Fermé le vendredi 25 décembre 2026 ·",
+   "schedule": "Du mercredi 16 décembre 2026 au dimanche 21 mars 2027 : · vendredi · de 10h00 à 22h00 · mardi, mercredi, jeudi, samedi · de 10h00 à 19h30 ·",
    "price": "Payant",
    "free": false,
    "url": "https://www.paris.fr/evenements/alive-with-shadows-de-mika-ninagawa-au-grand-palais-127061",
@@ -1552,44 +1574,6 @@
    "source": "opendata.paris.fr"
   },
   {
-   "id": "cine-club-du-cinema-des-cineastes-la-magie-du-merveilleux-12",
-   "category": "conference",
-   "title": "Ciné-club du cinéma des cinéastes : La magie du Merveilleux",
-   "description": "Chaque mois, le Cinéma des Cinéastes vous propose de découvrir un film rare et de qualité. Un petit verre est offert juste avant la séance avec une tombola !",
-   "venue": "Cinéma des Cinéastes",
-   "address": "7, avenue de Clichy 75017 Paris",
-   "arrondissement": "75017",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-21",
-   "schedule": "Le lundi 21 décembre 2026 · de à ·",
-   "price": "De 7 à 12 euros. Cartes illimitées acceptées.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/cine-club-du-cinema-des-cineastes-la-magie-du-merveilleux-128959",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/08/huge-afad0f3647c54e6a12389f433c5360da.png",
-   "tags": [],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "visite-guidee-de-l-exposition-de-la-vigne-au-verre-le-vin-ch",
-   "category": "conference",
-   "title": "Visite guidée « De la vigne au verre. Le vin chez Balzac »",
-   "description": "En dialogue avec les collections permanentes de la Maison de Balzac, venez découvrir l'exposition temporaire «De la vigne au verre. Le vin chez Balzac».",
-   "venue": "Maison de Balzac musée et bibliothèque",
-   "address": "47, rue Raynouard 75016 Paris",
-   "arrondissement": "75016",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-22",
-   "schedule": "Le mardi 22 décembre 2026 · de 12h30 à 14h00 ·",
-   "price": "Réservation sur la billetterie en ligne ou sur place le jour même TP : 7€ TR : 5€ + Entrée dans l'exposition",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/visite-guidee-de-l-exposition-de-la-vigne-au-verre-le-vin-chez-balzac-129878",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-fdbf4db6d8bd510639adca26e2a6f021.jpg",
-   "tags": [
-    "Littérature"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
    "id": "visites-guidees-de-l-exposition-l-etoffe-de-l-artiste-125432",
    "category": "conference",
    "title": "Visites guidées de l'exposition « L’étoffe de l’artiste",
@@ -1780,98 +1764,22 @@
    "source": "opendata.paris.fr"
   },
   {
-   "id": "la-veritable-histoire-de-la-reine-des-neiges-un-conte-de-noe",
+   "id": "au-pays-du-pere-noel-127515",
    "category": "theatre",
-   "title": "La véritable histoire de la reine des neiges - Un conte de Noël au théâtre Douze",
-   "description": "Redécouvrez sur scène le célèbre conte d’Andersen, magique et fascinant.",
-   "venue": "Théâtre Douze",
-   "address": "6 avenue Maurice Ravel 75012 Paris",
-   "arrondissement": "75012",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-24",
-   "schedule": "Du lundi 21 décembre 2026 au jeudi 24 décembre 2026 : · mercredi, jeudi · de 10h30 à 11h20 · lundi, mardi, mercredi · de 14h30 à 15h20 ·",
-   "price": "Tarif plein : 12 euros Tarif réduit : 9 euros",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/la-veritable-histoire-de-la-reine-des-neiges-un-conte-de-noel-au-theatre-douze-128706",
-   "image": "https://cdn.paris.fr/qfapv4/2026/12/02/huge-c025f590eae901c9ed32cdb0a3c18c66.jpg",
-   "tags": [
-    "Enfants",
-    "Littérature"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "le-rapt-de-louis-garrel-128290",
-   "category": "theatre",
-   "title": "Le Rapt de Louis Garrel",
-   "description": "Bryan Polach imagine une rencontre forcée, drôle et féroce avec Louis Garrel, son ancien camarade de promo du CNSAD, qui a réussi. Une réflexion acerbe sur le déterminisme social.",
-   "venue": "Théâtre de Belleville",
-   "address": "16, passage Piver 75011 Paris",
-   "arrondissement": "75011",
-   "start_date": "2026-12-03",
-   "end_date": "2026-12-26",
-   "schedule": "Du jeudi 03 décembre 2026 au samedi 26 décembre 2026 : · vendredi · de 19h15 à 20h30 · jeudi, samedi · de 21h15 à 22h30 ·",
-   "price": "De 12 à 28 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/le-rapt-de-louis-garrel-128290",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/25/huge-ba3216be70df6f744743b6fe5b776323.jpg",
-   "tags": [],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "conspirations-125610",
-   "category": "theatre",
-   "title": "Conspirations",
-   "description": "Un spectacle de Benoît Facerias, Maxime Schucht et Sylvain Vip. Mis en scène par Matthieu Hornuss.",
-   "venue": "Théâtre Michel",
-   "address": "38, rue des Mathurins 75008 Paris",
+   "title": "Au Pays du Père Noël",
+   "description": "Entrez vite, petits veinards, car cette année, et pour la toute première fois, le Père Noël vous reçoit chez lui : au Pôle Nord ! Et avec l’aide de ses lutins, il vous révélera tous ses secrets…. Dès votre arrivée, les lutins vous entraîneront à la découverte du Pays Magique,…",
+   "venue": "Théâtre Marigny",
+   "address": "Carré Marigny 75008 Paris",
    "arrondissement": "75008",
-   "start_date": "2026-10-18",
-   "end_date": "2026-12-27",
-   "schedule": "Du dimanche 18 octobre 2026 au dimanche 27 décembre 2026 : · dimanche · de 20h30 à 21h50 ·",
-   "price": "De 10 à 32 euros.",
+   "start_date": "2026-11-11",
+   "end_date": "2026-12-29",
+   "schedule": "Du mercredi 11 novembre 2026 au mardi 29 décembre 2026 : ·",
+   "price": "Carré Or : 35 € 1ère catégorie : 29 € 2e catégorie : 21 €",
    "free": false,
-   "url": "https://www.paris.fr/evenements/conspirations-125610",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/07/huge-c7bf44cb347c399a8f6c65b3955a0849.jpg",
-   "tags": [],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "comedie-francaise-le-suicide",
-   "category": "theatre",
-   "title": "Le Suicidé",
-   "description": "De Nikolaï Erdman, mise en scène de Stéphane Varupenne : reprise à la Comédie-Française.",
-   "venue": "Comédie-Française – Salle Richelieu",
-   "address": "1 place Colette, 75001 Paris",
-   "arrondissement": "75001",
-   "start_date": "2026-11-13",
-   "end_date": "2026-12-27",
-   "schedule": "Voir le calendrier du théâtre",
-   "price": "Selon la séance",
-   "free": false,
-   "url": "https://www.offi.fr/theatre/comedie-francaise-salle-richelieu-1912.html",
+   "url": "https://www.paris.fr/evenements/au-pays-du-pere-noel-127515",
+   "image": "https://cdn.paris.fr/qfapv4/2024/11/25/huge-8607240a1bf3b0846c9b75fbea994d41.jpg",
    "tags": [
-    "Théâtre classique"
-   ],
-   "source": "web"
-  },
-  {
-   "id": "les-rochambelles-debarquent-pour-la-premiere-fois-a-paris-au",
-   "category": "theatre",
-   "title": "Les Rochambelles débarquent pour la première fois à Paris",
-   "description": "Après leur succès au Festival d’Avignon 2025, Les Rochambelles débarquent pour la première fois à Paris, au Théâtre Michel, à partir du vendredi 25 septembre.",
-   "venue": "Théâtre Michel",
-   "address": "38, rue des Mathurins 75008 Paris",
-   "arrondissement": "75008",
-   "start_date": "2026-09-25",
-   "end_date": "2026-12-27",
-   "schedule": "Du vendredi 25 septembre 2026 au jeudi 31 décembre 2026 : · dimanche · de 15h30 à 17h30 · vendredi, samedi · de 19h00 à 21h00 ·",
-   "price": "De 15 à 44 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/les-rochambelles-debarquent-pour-la-premiere-fois-a-paris-au-theatre-michel-123095",
-   "image": "https://cdn.paris.fr/qfapv4/2026/09/23/huge-73f4117359ca656100995a5880a0c527.jpg",
-   "tags": [
-    "Histoire"
+    "Enfants"
    ],
    "source": "opendata.paris.fr"
   },
@@ -1949,6 +1857,24 @@
    "tags": [
     "Enfants"
    ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "je-suis-scarlett-vivien-leigh-au-dela-du-mythe-116718",
+   "category": "theatre",
+   "title": "Je suis Scarlett, Vivien Leigh, au-delà du mythe",
+   "description": "A la frontière du visible, Vivien Leigh affronte sa vie et ses fantômes. Elle n’a pas dit son dernier mot.",
+   "venue": "À LA FOLIE THEATRE",
+   "address": "6 rue de la Folie Méricourt 75011 Paris",
+   "arrondissement": "75011",
+   "start_date": "2026-09-06",
+   "end_date": "2027-01-03",
+   "schedule": "Du dimanche 06 septembre 2026 au dimanche 03 janvier 2027 : · dimanche · de 19h00 à 20h10 ·",
+   "price": "Tarif plein : 22€ Tarif réduit (demandeurs d'emploi, habitants du 11ème, groupe dès 6 personnes) : 18€ Tarif jeune…",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/je-suis-scarlett-vivien-leigh-au-dela-du-mythe-116718",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/20/huge-38fcf0b1a5c59e901316429dde9b895a.png",
+   "tags": [],
    "source": "opendata.paris.fr"
   },
   {
@@ -2033,7 +1959,7 @@
    "arrondissement": "75011",
    "start_date": "2026-12-20",
    "end_date": "2027-01-03",
-   "schedule": "Du lundi 21 décembre 2026 au dimanche 03 janvier 2027 : · samedi, dimanche · de 16h00 à 16h45 · lundi, mardi, mercredi, jeudi, vendredi · de 10h30 à 11h15 · Fermé le vendredi 01 janvier 2027 · Fermé…",
+   "schedule": "Du lundi 21 décembre 2026 au dimanche 03 janvier 2027 : · samedi, dimanche · de 16h00 à 16h45 · lundi, mardi, mercredi, jeudi, vendredi · de 10h30 à 11h15 · Fermé le vendredi 01 janvier 2027 ·",
    "price": "Tarif adulte : 16€ Tarif enfant : 12€",
    "free": false,
    "url": "https://www.paris.fr/evenements/michka-spectacle-musical-de-noel-pour-enfants-124201",
@@ -2247,7 +2173,7 @@
    "arrondissement": "75011",
    "start_date": "2026-11-12",
    "end_date": "2027-01-31",
-   "schedule": "Du jeudi 12 novembre 2026 au dimanche 31 janvier 2027 : · samedi, dimanche · de 18h00 à 19h30 · jeudi · de 19h30 à 21h00 · Fermé le jeudi 31 décembre 2026 · Fermé le jeudi 24 décembre 2026 ·",
+   "schedule": "Du jeudi 12 novembre 2026 au dimanche 31 janvier 2027 : · samedi, dimanche · de 18h00 à 19h30 · jeudi · de 19h30 à 21h00 · Fermé le jeudi 31 décembre 2026 ·",
    "price": "Tarif plein : 26€ Tarifs réduits : 20€ et 10€, voir conditions",
    "free": false,
    "url": "https://www.paris.fr/evenements/le-horla-de-maupassant-124799",
@@ -2322,11 +2248,29 @@
    "arrondissement": "75011",
    "start_date": "2026-12-04",
    "end_date": "2027-03-06",
-   "schedule": "Du vendredi 04 décembre 2026 au samedi 06 mars 2027 : · vendredi, samedi · de 21h00 à 22h15 · Fermé le vendredi 01 janvier 2027 · Fermé le vendredi 25 décembre 2026 ·",
+   "schedule": "Du vendredi 04 décembre 2026 au samedi 06 mars 2027 : · vendredi, samedi · de 21h00 à 22h15 · Fermé le vendredi 01 janvier 2027 ·",
    "price": "De 10 à 22 euros.",
    "free": false,
    "url": "https://www.paris.fr/evenements/billie-holiday-sunny-side-125256",
    "image": "https://cdn.paris.fr/qfapv4/2026/10/01/huge-d85626d52a3548db45b584e618367c28.jpg",
+   "tags": [],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "le-bouquiniste-mendel-de-stefan-zweig-125255",
+   "category": "theatre",
+   "title": "Le bouquiniste Mendel – de Stefan Zweig",
+   "description": "Un bouquiniste suscite l’admiration de la Vienne du début du XXème siècle par l’immensité de son savoir. La guerre de 14-18 va bouleverser son destin.",
+   "venue": "À La Folie Théâtre",
+   "address": "6, rue de la Folie Méricourt 75011 Paris",
+   "arrondissement": "75011",
+   "start_date": "2026-12-04",
+   "end_date": "2027-03-06",
+   "schedule": "Du vendredi 04 décembre 2026 au samedi 06 mars 2027 : · vendredi, samedi · de 19h30 à 20h45 · Fermé le vendredi 01 janvier 2027 ·",
+   "price": "De 10 à 22 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-bouquiniste-mendel-de-stefan-zweig-125255",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/01/huge-9f7387fb432aa95a628956de4ac5a7c7.jpeg",
    "tags": [],
    "source": "opendata.paris.fr"
   },
@@ -2459,89 +2403,6 @@
    "source": "opendata.paris.fr"
   },
   {
-   "id": "grand-concert-de-chants-traditionnels-de-noel-23349",
-   "category": "spectacle",
-   "title": "Grand concert de chants traditionnels de Noël",
-   "description": "Plongez dans la magie de Noël avec notre Grand Concert de Chants Traditionnels à l'Église de La Madeleine. On espère vous y entendre chanter !",
-   "venue": "Église de La Madeleine",
-   "address": "place de la Madeleine 75008 Paris",
-   "arrondissement": "75008",
-   "start_date": "2026-12-21",
-   "end_date": "2026-12-23",
-   "schedule": "Le lundi 21 décembre 2026 · de 20h45 à 22h00 · Le mercredi 23 décembre 2026 · de 20h45 à 22h00 ·",
-   "price": "De 20 à 70 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/grand-concert-de-chants-traditionnels-de-noel-23349",
-   "image": "https://cdn.paris.fr/qfapv4/2025/04/01/huge-1de0f0cce8245afe127fac79a14067c4.jpg",
-   "tags": [
-    "Concert"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "la-voix-de-noel-le-spectacle-immersif-a-ne-pas-rater-127567",
-   "category": "spectacle",
-   "title": "La Voix de Noël : le spectacle immersif à ne pas rater!",
-   "description": "Après «Éternelle Notre-Dame», vue par plus de 675 000 visiteurs dans le monde, Bruno Seillier présente «La Voix de Noël», son nouveau spectacle immersif. Pendant l’Avent, les chefs-d’œuvre de la peinture prennent vie sous les voûtes de l’ancienne église Saint-Honoré-d’Eylau…",
-   "venue": "Ancienne Eglise Saint-Honoré-d'Eylau",
-   "address": "9, place Victor Hugo 75116 Paris",
-   "arrondissement": "75116",
-   "start_date": "2026-11-28",
-   "end_date": "2026-12-23",
-   "schedule": "Du samedi 28 novembre 2026 au mercredi 23 décembre 2026 : · vendredi, samedi · de 21h15 à 22h15 · mercredi, jeudi, vendredi, samedi, dimanche · de 20h00 à 21h00 · mercredi, jeudi, vendredi, samedi,…",
-   "price": "Places à partir de 14,99 € Privatisation possible, écrivez à contact@lavoixdenoel.fr",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/la-voix-de-noel-le-spectacle-immersif-a-ne-pas-rater-127567",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/13/huge-88f54bb9116f32ee85745137a80e0778.jpg",
-   "tags": [
-    "Enfants",
-    "Loisirs",
-    "Spectacle musical"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "le-concert-de-noel-christmas-par-candelight-126868",
-   "category": "spectacle",
-   "title": "Le concert de Noël « Christmas par Candelight",
-   "description": "Un concert de Noël live à la bougie avec des stars du West End, autour des plus grands classiques comme Last Christmas ou All i Want for Christmas is you.",
-   "venue": "Salle Pleyel",
-   "address": "252 Rue du Faubourg Saint-Honoré 75008 Paris",
-   "arrondissement": "75008",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-23",
-   "schedule": "Le mercredi 23 décembre 2026 · de 20h00 à 22h00 ·",
-   "price": "À partir de 26 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/christmas-by-candlelight-le-grand-spectacle-des-chansons-de-noel-126868",
-   "image": "https://cdn.paris.fr/qfapv4/2026/10/30/huge-534ca8ee7339db1a2ffad1343ccda96c.jpg",
-   "tags": [
-    "Concert",
-    "Spectacle musical"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
-   "id": "gravity-other-myths-126915",
-   "category": "spectacle",
-   "title": "Gravity & Other Myths",
-   "description": "La compagnie australienne Gravity & Other Myths revient à La Villette avec un spectacle ébouriffant de virtuosité.",
-   "venue": "La Villette",
-   "address": "211, avenue Jean Jaurès 75019 Paris",
-   "arrondissement": "75019",
-   "start_date": "2026-12-02",
-   "end_date": "2026-12-26",
-   "schedule": "Du mercredi 02 décembre 2026 au samedi 26 décembre 2026 : · mardi, mercredi, jeudi, vendredi · de 19h00 à 20h00 · samedi · de 18h00 à 19h00 · dimanche · de 16h00 à 17h00 ·",
-   "price": "De 10 à 28 euros.",
-   "free": false,
-   "url": "https://www.paris.fr/evenements/gravity-other-myths-126915",
-   "image": "https://cdn.paris.fr/qfapv4/2026/11/02/huge-a797119fbb139cf06f811ac7e29f6df3.jpg",
-   "tags": [
-    "Cirque"
-   ],
-   "source": "opendata.paris.fr"
-  },
-  {
    "id": "requiem-de-faure-3eme-symphonie-de-beethoven-36806",
    "category": "spectacle",
    "title": "Requiem de Fauré, 3ème symphonie de Beethoven",
@@ -2579,6 +2440,48 @@
    "image": "https://cdn.paris.fr/qfapv4/2024/06/21/huge-a16c313dd2a81e9da9289e6f5c4437a3.jpg",
    "tags": [
     "Concert"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "reveillon-2027-au-new-morning-concert-live-et-soiree-dj-s-12",
+   "category": "spectacle",
+   "title": "Réveillon 2027 au New Morning : concert live et soirée DJ's",
+   "description": "Grand concert soul-funk de Lady Sheesha Rose & The Sunshine Band, puis DJ’s jusqu’à l’aube : le réveillon le plus groovy de Paris se passe au New Morning.",
+   "venue": "New Morning",
+   "address": "9 rue des Petites Écuries 75010 Paris",
+   "arrondissement": "75010",
+   "start_date": "2026-12-31",
+   "end_date": "2027-01-01",
+   "schedule": "Le jeudi 31 décembre 2026 · de 21h00 à 05h00 ·",
+   "price": "De 30 à 60 euros + frais de location. Formule Soirée (1h-5h, 1 boisson au choix) : 30 euros . Formule Concert (21h-5h,…",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/reveillon-2027-au-new-morning-concert-live-et-soiree-dj-s-126794",
+   "image": "https://cdn.paris.fr/qfapv4/2026/10/29/huge-3964a989c4e528568b801110cc1ba82e.jpg",
+   "tags": [
+    "Concert",
+    "Nuit",
+    "Spectacle musical"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "casse-noisette-116374",
+   "category": "spectacle",
+   "title": "Casse-noisette",
+   "description": "Le ballet magique « Casse-noisette » fait son entrée traditionnelle sur scène en hiver.",
+   "venue": "Théâtre Le 13e Art",
+   "address": "30, avenue d'Italie 75013 Paris",
+   "arrondissement": "75013",
+   "start_date": "2026-12-03",
+   "end_date": "2027-01-02",
+   "schedule": "Du jeudi 03 décembre 2026 au samedi 02 janvier 2027 : · mercredi, jeudi, vendredi, samedi · de 15h00 à 17h00 ·",
+   "price": "De 45 à 75 euros.",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/casse-noisette-116374",
+   "image": "https://cdn.paris.fr/qfapv4/2026/07/15/huge-03d9e0dd8908d139f43dbccf969135b5.png",
+   "tags": [
+    "Danse"
    ],
    "source": "opendata.paris.fr"
   },
@@ -2851,6 +2754,27 @@
    "image": "https://cdn.paris.fr/qfapv4/2026/09/25/huge-8a6cfe64eb500fa213580967c09abcb9.jpeg",
    "tags": [
     "Concert",
+    "Spectacle musical"
+   ],
+   "source": "opendata.paris.fr"
+  },
+  {
+   "id": "le-chat-botte-le-musical-129887",
+   "category": "spectacle",
+   "title": "Le Chat Botté, le musical",
+   "description": "Après les succès de Pirates : Le Destin d’Evan Kingsley et Sherlock Holmes l’aventure musicale (Trophée de la comédie musicale jeune public 2023), Les Frères Safa revisitent la fabuleuse histoire du chat botté.",
+   "venue": "Théâtre de la Gaité Montparnasse",
+   "address": "26, rue de la Gaité 75014 Paris",
+   "arrondissement": "75014",
+   "start_date": "2026-09-19",
+   "end_date": "2027-05-29",
+   "schedule": "Du samedi 19 septembre 2026 au samedi 29 mai 2027 : ·",
+   "price": "Carré Or : 42€ 1ère catégorie : 33€ 2e catégorie : 25€",
+   "free": false,
+   "url": "https://www.paris.fr/evenements/le-chat-botte-le-musical-129887",
+   "image": "https://cdn.paris.fr/qfapv4/2026/12/17/huge-de215c7f7f906cc2c8785fc9fa37168c.jpg",
+   "tags": [
+    "Enfants",
     "Spectacle musical"
    ],
    "source": "opendata.paris.fr"
